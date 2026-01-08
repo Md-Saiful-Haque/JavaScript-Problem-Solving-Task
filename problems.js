@@ -36,7 +36,7 @@ function palindrome(str) {
 }
 
 console.log(palindrome("madam"));
-console.log(palindrome("saiful"));
+console.log(palindrome("hello"));
 
 
 // Problem 4: Find the Maximum Number
@@ -86,3 +86,68 @@ function sumArrayNum(arr) {
 console.log(sumArrayNum([1, 2, 3, 4]))
 
 
+// Problem 7: Find Even Numbers in an Array
+
+function findEvenNumbers(arr) {
+    const evenNumbers = [];
+    for (let num of arr) {
+        if (num % 2 === 0) {
+            evenNumbers.push(num);
+        }
+    }
+    return evenNumbers;
+}
+
+console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]))
+
+
+// Problem 8: Capitalize First Letter of Each Word
+
+function capitalizeLetters(str) {
+    let words = str.split(" ");
+    let result = [];
+
+    for (let i = 0; i < words.length; i++) {
+        let word = words[i];
+        let capitalized = word[0].toUpperCase() + word.slice(1);
+        result.push(capitalized);
+    }
+    return result.join(" ");
+}
+
+
+console.log(capitalizeLetters("hello world")); 
+
+
+// Problem 9: Find the Factorial of a Number
+
+function factorial(number) {
+    let result = 1;
+
+    for (let i = 1; i <= number; i++) {
+        result *= i;
+    }
+    return result;
+}
+
+
+console.log(factorial(5)); 
+
+
+// Problem 10: PingPong Challenge
+
+function pingPong() {
+    for (let i = 1; i <= 20; i++) {
+        if (i % 3 === 0 && i % 5 === 0) {
+            console.log("PingPong");
+        } else if (i % 3 === 0) {
+            console.log("Ping");
+        } else if (i % 5 === 0) {
+            console.log("Pong");
+        } else {
+            console.log(i);
+        }
+    }
+}
+
+pingPong()
